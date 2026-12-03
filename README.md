@@ -1,6 +1,12 @@
-# job track stat
+# Job Track Stat
 
 A private, self-hosted job-application tracker. Paste a job link to start tracking it, and your Gmail keeps its status and assessment deadlines up to date.
+
+## Why
+
+Because nothing says "dream career" like a spreadsheet with 14 colour-coded columns, last updated three rejections ago. I got tired of lovingly documenting my own ghosting by hand, so I did the mature thing and vibe coded my way out of it. The rejections are now fully automated. You're welcome.
+
+## What it does
 
 - Reads the company, role, location and closing date from a job link
 - Moves jobs through applied, assessment, interview, offer and rejected as emails arrive
